@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles/style.css">
+  <title>08 - De Figma a CSS</title>
+</head>
+
+<body>
+  <header>
+    Pádel Tecnocampus - Grupo 15
+  </header>
+  <div class="main diapositiva">
+    <h1>De Figma a CSS</h1>
+    <p>Reproducció dels colors i de la tipografia del prototip original.</p>
+    <div class="dues-columnes">
+      <section class="targeta">
+        <h2>Paleta del prototip</h2>
+        <ul class="paleta">
+          <li><span class="color-fons"></span> Fons · #004C2C</li>
+          <li><span class="color-botons"></span> Botons · #007343</li>
+          <li><span class="color-text"></span> Text · #FAFAFA</li>
+        </ul>
+        <h2>Tipografia</h2>
+        <p>Estil monoespaiat amb serifa. Cal verificar el nom a Figma.</p>
+      </section>
+      <figure class="figura">
+        <pre class="exemple-codi"><code>body {
+    background-color: #004C2C;
+    color: #FAFAFA;
+    font-family: "Courier New", monospace;
+}
+
+.button {
+    background-color: #007343;
+}</code></pre>
+        <figcaption>Courier New és una aproximació visual. Colors extrets del PDF.</figcaption>
+      </figure>
+    </div>
+  </div>
+  <footer>
+    <nav>
+      <a class="button" href="07-html.html">← Anterior</a>
+      <div class="pagina">
+        8/11
+      </div>
+      <a class="button" href="09-css-fragmento.html">Següent →</a>
+    </nav>
+  </footer>
+</body>
+
+</html>

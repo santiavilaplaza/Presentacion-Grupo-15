@@ -29,3 +29,515 @@ footer {
   text-align: center;
   gap: 1rem;
 }
+
+.projecte,
+.benchmarking,
+.sketch,
+.diapositiva {
+  background-color: #FAF7F1;
+  justify-content: flex-start;
+  align-items: stretch;
+  text-align: left;
+  gap: 0.75rem;
+}
+
+.projecte h1,
+.benchmarking h1,
+.sketch h1,
+.diapositiva h1 {
+  margin: 0;
+  color: #1A2B4D;
+}
+
+.projecte-objectiu,
+.benchmarking > p,
+.sketch > p,
+.diapositiva > p {
+  margin: 0;
+  color: #59677C;
+}
+
+.projecte-contingut {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.5fr);
+  gap: 1rem;
+  flex: 1;
+  min-height: 0;
+}
+
+.projecte-resum {
+  background-color: #192A46;
+  color: #f2f2f2;
+  border-radius: 8px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.projecte-resum h2,
+.projecte-resum h3,
+.projecte-resum p,
+.pact-targeta h2,
+.pact-targeta p {
+  margin: 0;
+}
+
+.projecte-resum p {
+  margin-top: 0.75rem;
+}
+
+.projecte-resum > p {
+  max-width: 320px;
+  align-self: center;
+}
+
+.projecte-resum h3 {
+  color: #D8C9F2;
+}
+
+.projecte-pact {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(min-content, 1fr));
+  gap: 0.75rem;
+}
+
+.pact-targeta {
+  background-color: #E6EDF4;
+  color: #1A2B4D;
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.pact-targeta:nth-child(even) {
+  background-color: #DDD2F2;
+}
+
+.pact-targeta h2 {
+  font-size: 1rem;
+}
+
+.pact-targeta p {
+  margin-top: 0.5rem;
+}
+
+.pact-lletra {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  margin-top: 1rem;
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: bold;
+  line-height: 1;
+}
+
+.projecte,
+.benchmarking,
+.sketch,
+.diapositiva {
+  overflow-y: auto;
+}
+
+.benchmarking-contingut,
+.benchmarking-alternatives,
+.benchmarking-analisi {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.benchmarking-contingut {
+  flex: 1;
+  grid-template-rows: minmax(min-content, 1fr) minmax(min-content, 1.8fr);
+}
+
+.benchmarking-alternatives {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.benchmarking-analisi {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
+}
+
+.benchmarking-targeta {
+  background-color: white;
+  color: #1A2B4D;
+  border: 1px solid #E6EDF4;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.benchmarking-alternatives .benchmarking-targeta:first-child {
+  background-color: #E6EDF4;
+}
+
+.benchmarking-alternatives img {
+  display: block;
+  width: 10rem;
+  max-width: 100%;
+  height: 4rem;
+  object-fit: contain;
+  margin: 1rem auto 0;
+}
+
+.benchmarking-analisi .benchmarking-targeta:first-child {
+  background-color: #DDD2F2;
+}
+
+.benchmarking-targeta h2,
+.sketch-canvis h2,
+.targeta h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.benchmarking-targeta p,
+.benchmarking-targeta ul,
+.sketch-canvis ul,
+.targeta > p,
+.targeta > ul {
+  margin: 0.5rem 0 0;
+}
+
+.benchmarking-targeta ul,
+.sketch-canvis ul,
+.targeta > ul {
+  padding-left: 1rem;
+}
+
+.benchmarking-targeta li + li,
+.sketch-canvis li + li,
+.targeta li + li {
+  margin-top: 0.5rem;
+}
+
+.benchmarking-targeta li::marker,
+.sketch-canvis li::marker,
+.targeta li::marker {
+  color: #A696D2;
+}
+
+.sketch-contingut {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.sketch-marc,
+.sketch-canvis {
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.sketch-marc {
+  background-color: white;
+  border: 1px solid #E6EDF4;
+}
+
+.sketch-mostra {
+  min-height: 12rem;
+  aspect-ratio: 5 / 3;
+  background-color: black;
+  color: #f2f2f2;
+  display: flex;
+  flex-direction: column;
+}
+
+.sketch-menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #555;
+  font-size: 0.75rem;
+}
+
+.sketch-menu strong,
+.sketch-reserva,
+.sketch-inici h2 {
+  text-transform: uppercase;
+}
+
+.sketch-reserva {
+  border: 1px solid #C04040;
+  padding: 0.25rem 0.5rem;
+}
+
+.sketch-inici {
+  padding: 1.5rem 0.75rem;
+  text-align: center;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.sketch-inici h2 {
+  margin: 0;
+  font-size: clamp(1.125rem, 3vw, 2.25rem);
+}
+
+.sketch-inici p {
+  margin: 0.5rem 0 0;
+  font-size: 0.875rem;
+}
+
+.sketch-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+}
+
+.sketch-canvis {
+  background-color: #DDD2F2;
+  color: #1A2B4D;
+}
+
+.dues-columnes,
+.files {
+  display: grid;
+  gap: 1rem;
+}
+
+.dues-columnes {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+}
+
+.files {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.esquerra-ampla {
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+}
+
+.targeta {
+  background-color: white;
+  color: #1A2B4D;
+  border: 1px solid #E6EDF4;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.targeta-lila {
+  background-color: #DDD2F2;
+}
+
+.targeta-blava {
+  background-color: #E6EDF4;
+}
+
+.targeta > ul:first-child {
+  margin-top: 0;
+}
+
+.figma-captura {
+  display: block;
+  width: 100%;
+  max-width: 32rem;
+  height: auto;
+  margin: 0 auto;
+}
+
+.targeta h2 + .figma-captura {
+  margin-top: 1rem;
+}
+
+.html-mostra {
+  margin: 1rem 0 0;
+  color: black;
+  font-family: "Times New Roman", serif;
+}
+
+.html-menu {
+  color: #0000EE;
+  text-decoration: underline;
+}
+
+.exemple-codi {
+  margin: 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid #D4DFEA;
+  border-radius: 6px;
+  background-color: #E6EDF4;
+  color: #1A2B4D;
+  font-size: 1rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.figura {
+  margin: 0;
+}
+
+.figura figcaption {
+  margin-top: 0.5rem;
+  color: #59677C;
+  font-size: 0.875rem;
+}
+
+.targeta > .paleta {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.paleta li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: bold;
+}
+
+.paleta span {
+  width: 3rem;
+  height: 2rem;
+  border: 1px solid #E6EDF4;
+  border-radius: 8px;
+}
+
+.color-fons,
+.resultat-css {
+  background-color: #004C2C;
+}
+
+.color-botons,
+.resultat-targeta {
+  background-color: #007343;
+}
+
+.color-text {
+  background-color: #FAFAFA;
+}
+
+.resultat-css {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+  border-radius: 8px;
+}
+
+.resultat-targeta {
+  width: 300px;
+  min-width: 0;
+  padding: 20px;
+  margin: 15px;
+  border: 1px solid #FAFAFA;
+  border-radius: 8px;
+  color: #FAFAFA;
+  text-align: center;
+}
+
+.resultat-targeta p {
+  margin: 0.5rem 0 0;
+}
+
+.dificultat {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.5fr);
+  gap: 1rem;
+}
+
+.dificultat > p {
+  margin: 0;
+}
+
+.conclusions-passos {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.conclusions-passos li {
+  position: relative;
+  padding: 1rem 0.5rem;
+  border-radius: 8px;
+  background-color: #DDD2F2;
+  color: #1A2B4D;
+  font-weight: bold;
+  text-align: center;
+}
+
+.conclusions-passos li + li::before {
+  content: "→" / "";
+  position: absolute;
+  left: -1.25rem;
+  color: #59677C;
+}
+
+.conclusions-passos li:last-child {
+  background-color: #192A46;
+  color: #f2f2f2;
+}
+
+@media (max-width: 700px) {
+  .projecte-contingut {
+    grid-template-columns: 1fr;
+  }
+
+  .projecte-pact {
+    grid-template-rows: auto;
+  }
+
+  .benchmarking-contingut {
+    grid-template-rows: auto auto;
+  }
+
+  .benchmarking-alternatives,
+  .benchmarking-analisi,
+  .sketch-contingut {
+    grid-template-columns: 1fr;
+  }
+
+  .dues-columnes,
+  .dificultat,
+  .conclusions-passos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dificultat,
+  .conclusions-passos {
+    gap: 0.5rem;
+  }
+
+  .conclusions-passos li + li::before {
+    content: none;
+  }
+}
+
+.logo img {
+  width: 300px;
+  height: 200px;
+}
+
+.button {
+    background-color: #192A46;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+footer nav {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.projecte-resum{
+
+}
